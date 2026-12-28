@@ -1,2 +1,5 @@
-2026/12/28-18:57:14.898 1930 Creating DB C:\Users\himan\OneDrive\Desktop\FundFlow\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Extension State since it was missing.
-2026/12/28-18:57:14.912 1930 Delete type=3 #1
+2026/12/28-18:57:51.900 826c Recovering log #3
+2026/12/28-18:57:51.900 826c Level-0 table #5: started
+2026/12/28-18:57:51.900 826c Level-0 table #5: 0 bytes OK
+2026/12/28-18:57:51.907 826c Delete type=0 #3
+2026/12/28-18:57:51.907 826c Delete type=3 #2
