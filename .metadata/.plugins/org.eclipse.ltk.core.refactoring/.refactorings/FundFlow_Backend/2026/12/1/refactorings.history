@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy package &apos;com.fundFlow&apos; to &apos;FundFlow_Backend/src/main/java/com.fundFlow&apos;&#x0D;&#x0A;- Original project: &apos;FundFlow_Backend&apos;&#x0D;&#x0A;- Destination element: &apos;FundFlow_Backend/src/main/java/com.fundFlow&apos;&#x0D;&#x0A;- Original element: &apos;FundFlow_Backend/src/main/java/com.fundFlow&apos;" description="Copy package" destination="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.fundFlow" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.fundFlow" flags="589830" fragments="1" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1798464776333" version="1.0"/>
+</session>

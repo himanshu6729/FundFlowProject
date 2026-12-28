@@ -1,2 +1,5 @@
-2026/12/28-18:57:14.823 28ac Creating DB C:\Users\himan\OneDrive\Desktop\FundFlow\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata since it was missing.
-2026/12/28-18:57:14.853 28ac Delete type=3 #1
+2026/12/28-18:57:51.832 826c Recovering log #3
+2026/12/28-18:57:51.833 826c Level-0 table #5: started
+2026/12/28-18:57:51.836 826c Level-0 table #5: 253 bytes OK
+2026/12/28-18:57:51.845 826c Delete type=0 #3
+2026/12/28-18:57:51.845 826c Delete type=3 #2
